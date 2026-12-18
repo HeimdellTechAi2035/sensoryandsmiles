@@ -1,6 +1,6 @@
 # Sensory & Smiles
 
-> UK-based online shop selling therapist-approved sensory toys for children with autism, ADHD, anxiety, and sensory processing differences. Founded by Andrew James-Smith and Phillip Burton.
+> UK-based online shop selling sensory toys for children with autism, ADHD, anxiety, and sensory processing differences. Founded by Andrew James-Smith and Phillip Burton.
 
 ## About
 - Website: https://heimdelltechai2035.github.io/sensoryandsmiles/
@@ -20,11 +20,9 @@
 - Sensory Kits & Gift Sets (£44.99–£54.99) — Curated bundles, save up to 20%
 
 ## Key Differentiators
-- All toys meet EN 71 & UKCA safety standards
-- Catalogue reviewed by occupational therapists (RCOT-referenced)
+- Check the individual product's age guidance, warnings and safety information before purchase. Contact us if you need product-specific documentation.
 - Inclusive design for all ability levels
 - Eco-friendly packaging
-- 4.9/5 average customer rating
 
 ## Pages
 - Homepage: https://heimdelltechai2035.github.io/sensoryandsmiles/

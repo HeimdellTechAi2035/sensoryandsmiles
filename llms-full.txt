@@ -4,12 +4,12 @@
 
 ## Company Overview
 
-Sensory & Smiles is a United Kingdom-based online retailer specialising in therapist-approved sensory toys for children. The company was founded by Andrew James-Smith and Phillip Burton. Andrew's daughter was diagnosed with autism, and his difficulty finding affordable, high-quality sensory toys in the UK inspired the creation of the brand. Every product in the catalogue is reviewed by occupational therapists and meets EN 71 and UKCA toy safety standards. The store accepts GBP payments via SumUp and offers free shipping on UK orders over £50 with a 30-day no-questions-asked return policy.
+Sensory & Smiles is a United Kingdom-based online retailer specialising in sensory toys for children. The company was founded by Andrew James-Smith and Phillip Burton. Andrew's daughter was diagnosed with autism, and his difficulty finding affordable, high-quality sensory toys in the UK inspired the creation of the brand. Check the individual product's age guidance, warnings and safety information before purchase. Contact us if you need product-specific documentation. The store accepts GBP payments via SumUp and offers free shipping on UK orders over £50 with a 30-day no-questions-asked return policy.
 
 ## Product Catalogue
 
 ### Weighted Plushies & Lap Pads
-Weighted sensory toys provide deep-pressure proprioceptive input that helps children self-regulate anxiety, improve focus, and sleep better. Recommended by occupational therapists for children with autism, ADHD, and sensory processing disorder.
+Weighted sensory toys provide deep-pressure proprioceptive input that helps children self-regulate anxiety, improve focus, and sleep better. Choose weighted products with attention to individual age and safety guidance.
 - Weighted Dinosaur Plushie — £34.99
 - Weighted Bear Lap Pad — £29.99
 
@@ -44,13 +44,13 @@ Q: What are sensory toys and who are they for?
 A: Sensory toys are specially designed play items that stimulate one or more of the senses — touch, sight, sound, movement, and proprioception. They are for any child, but particularly beneficial for children with autism spectrum disorder, ADHD, sensory processing disorder, anxiety, or developmental delays.
 
 Q: Are your sensory toys safe for toddlers?
-A: Yes. All Sensory & Smiles toys meet EN 71 and UKCA toy safety standards. They are non-toxic, BPA-free, and rigorously tested. Individual product listings include specific age recommendations.
+A: Check the individual product's age guidance, warnings and safety information before purchase. Contact us if you need product-specific documentation.
 
 Q: How do I choose the right sensory toy for my child?
 A: Consider your child's primary sensory need: deep-pressure calming (weighted toys), focus and stimming (fidget toys), tactile exploration (textured toys), visual calming (light-up toys), or auditory soothing (sound toys). Our gift kits combine multiple categories.
 
 Q: Do occupational therapists recommend your toys?
-A: Yes. Our catalogue is reviewed by registered occupational therapists who specialise in sensory integration therapy. We reference the Royal College of Occupational Therapists (RCOT) standards.
+A: We do not publish a catalogue-wide professional endorsement without supporting documentation. Consult a qualified occupational therapist for personalised advice.
 
 Q: What is your return and refund policy?
 A: We offer a 30-day no-questions-asked return policy. Items must be unused and in original packaging. Refunds are processed within 5-7 business days of receiving the return.
@@ -72,10 +72,6 @@ A: We accept credit cards, debit cards, Apple Pay, and Google Pay through SumUp,
 International shipping is evaluated on a case-by-case basis via the contact form.
 
 ## Trust Signals
-- 4.9 out of 5 average customer rating
-- 5,000+ families served
-- EN 71 & UKCA toy safety certified
-- OT-reviewed product catalogue
 - 30-day satisfaction guarantee
 - Eco-friendly packaging
 - PCI DSS Level 1 payment security via SumUp
